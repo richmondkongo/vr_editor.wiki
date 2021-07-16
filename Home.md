@@ -1,0 +1,2 @@
+VR editor est une application permettant de créer des visites en réalités virtuelles de plantations, de biens immobiliers et bien d'autres encore.
+Vous avez juste besoin d'image en 360 pour créer votre visite virtuelle et casque de VR pour en profiter.
